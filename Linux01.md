@@ -1,1 +1,0 @@
-<script src="https://gist.github.com/wwfandy/685501f5c4e7b05968b9994401d846b6.js"></script>
